@@ -42,7 +42,7 @@
   <main id="main">
     <h1>Curriculum Vitae</h1>
 
-    <p>The same content as the <a href="/assets/Devansh_Garg_CV.pdf" target="_blank" rel="noopener">PDF version</a>. Last updated November 2026.</p>
+    <p>The same content as the <a href="/assets/Devansh_Garg_CV.pdf" target="_blank" rel="noopener">PDF version</a>. Last updated December 2026.</p>
 
     <h2>Research Interests</h2>
     <p>Systems for large-scale machine learning: improving the efficiency of training and inference.
@@ -56,21 +56,10 @@
         <span class="when">Jul 2025 – May 2028</span>
       </div>
       <div class="entry-sub">
-        <ul><li>Coursework: Advanced Data Structures, Software Verification, Security in Intelligent
+        <ul><li>Coursework: Software Verification, Security in Intelligent
         Systems, Visual Computing, Topics in Networks, Systems for ML, Practical Malware
         Analysis</li></ul>
         <span class="when">CGPA 9.39/10</span>
-      </div>
-    </div>
-    <div class="entry">
-      <div class="entry-head">
-        <h3>NIT Goa <span>· B.Tech, Computer Science and Engineering</span></h3>
-        <span class="when">Nov 2021 – May 2025</span>
-      </div>
-      <div class="entry-sub">
-        <ul><li>Coursework: Computer Networks, Computer Organization and Architecture,
-        Theory of Computation</li></ul>
-        <span class="when">CGPA 8.9/10</span>
       </div>
     </div>
     <div class="entry">
@@ -80,6 +69,17 @@
       </div>
       <ul><li>Coursework: Advanced Topics in Cryptology, Network Security, Quantum Computing,
       Machine Learning</li></ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>NIT Goa <span>· B.Tech, Computer Science and Engineering</span></h3>
+        <span class="when">Nov 2021 – May 2025</span>
+      </div>
+      <div class="entry-sub">
+        <ul><li>Coursework: Computer Networks, Computer Organization and Architecture,
+        Theory of Computation</li></ul>
+        <span class="when">CGPA 8.98/10</span>
+      </div>
     </div>
 
     <h2>Publications</h2>
@@ -109,8 +109,8 @@
         <span class="when">Jul 2025 – present</span>
       </div>
       <ul>
-        <li>Software-systems-level optimization for AI inference, targeting the cost break-even point
-        at which self-hosting open-weight models becomes cheaper than commercial API access.</li>
+        <li>Software-systems-level optimization for AI inference: the cost break-even point where
+        self-hosting open-weight models beats commercial APIs.</li>
         <li>Datacenter congestion control for high-performance networking, using DPDK and RDMA.</li>
       </ul>
     </div>
@@ -126,7 +126,23 @@
         within ±4% of published results.</li>
         <li>Quantified the cost of dense sums on programmable cores: Flare peaks at 54% of its
         6.4 Tbps line rate and needs an estimated 10.6× more logic area than ideal fixed adders at line
-        rate; instruction traces attribute 73% of handler cycles to loads and stores.</li>
+        rate.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>LLM Inference Engine with Runtime Re-sharding (Seesaw) <span>· IIT Hyderabad, course project</span></h3>
+        <span class="when">Nov – Dec 2026</span>
+      </div>
+      <ul>
+        <li>Built a 1500-line Python inference engine for Gemma 4 12B on two heterogeneous 24 GB GPUs:
+        pipeline-parallel prefill, tensor-parallel decode, re-sharding weights and KV cache over NCCL
+        at each phase change.</li>
+        <li>Reached 1.31× the throughput of vLLM's best layout at 512-token outputs and 1.27–1.28×
+        at 1024, from 32 concurrent requests up, with no failed requests at any level.</li>
+        <li>Attributed the gain to re-sharding, not engine differences: the same engine pinned to TP
+        matched vLLM TP2 at 0.99–1.07×.
+        <a href="https://github.com/garg-tech/seesaw" target="_blank" rel="noopener">[code]</a></li>
       </ul>
     </div>
     <div class="entry">
@@ -135,8 +151,8 @@
         <span class="when">2025</span>
       </div>
       <ul>
-        <li>Built the live demonstration for P4Auth, showing three configurations side by side:
-        baseline HULA load balancing, HULA under a compromised switch, and HULA protected by P4Auth.</li>
+        <li>Built the live demonstration for P4Auth: baseline HULA load balancing, HULA under a
+        compromised switch, and HULA protected by P4Auth, side by side.</li>
         <li>Acknowledged in <em>Securing In-Network Traffic Control Systems with P4Auth</em>
         (IEEE/IFIP DSN 2025). <a href="https://ieeexplore.ieee.org/document/11068833" target="_blank" rel="noopener">[IEEE Xplore]</a></li>
       </ul>
@@ -151,8 +167,8 @@
         BMv2–Mininet testbed using P4; simulated adversarial table-rule modification via the switch CLI.</li>
         <li>Measured attack-detection time against network size for both systems, establishing that
         P4TVal detects rule manipulation 10× faster than REV and stays constant as hop count grows.</li>
-        <li>Evaluated data-plane overhead on an Aurora 610 Intel Tofino switch (bf-sde 9.9.0, PTF):
-        ingress-pipeline latency over 5,000 packets, showing ~50 ns added per packet.
+        <li>Evaluated data-plane overhead on an Aurora 610 Intel Tofino (bf-sde 9.9.0, PTF):
+        ~50 ns added per packet over 5,000 packets.
         <a href="https://github.com/garg-tech/p4-rev-baseline" target="_blank" rel="noopener">[code]</a></li>
       </ul>
     </div>
@@ -163,8 +179,8 @@
       </div>
       <ul>
         <li>Designed a flexible XOR-based secret image sharing scheme enabling partial recovery with
-        perfect secrecy; published as XF-SISS at IEEE OCIT 2025.</li>
-        <li>Evaluated PSNR benchmarks over large image datasets using Python, OpenCV, and NumPy.</li>
+        perfect secrecy, evaluated by PSNR over large image datasets; published as XF-SISS at IEEE
+        OCIT 2025.</li>
       </ul>
     </div>
 
@@ -176,9 +192,7 @@
       </div>
       <ul>
         <li>Added AIGER circuit output and integrated the Pedant DQBF solver into BoSy, an open-source
-        bounded-synthesis tool written in Swift.</li>
-        <li>Authored the technical documentation for the extended toolchain, covering solver backends,
-        bound-search strategies, and a guide to the codebase.
+        bounded-synthesis tool written in Swift; authored the toolchain documentation.
         <a href="https://github.com/garg-tech/BoSy-Project" target="_blank" rel="noopener">[code]</a></li>
       </ul>
     </div>
@@ -190,9 +204,8 @@
         <span class="when">Jan – May 2026</span>
       </div>
       <ul>
-        <li>Graduate-level course (CS6903), with Dr. Praveen Tammana and Dr. Saurabh Kumar.</li>
-        <li>Designed capture-the-flag problems, quizzes, and assignments; conducted vivas, graded
-        submissions, and invigilated examinations.</li>
+        <li>Graduate-level course with Dr. Praveen Tammana and Dr. Saurabh Kumar. Designed
+        capture-the-flag problems, quizzes, and assignments; conducted vivas and graded submissions.</li>
       </ul>
     </div>
     <div class="entry">
@@ -201,8 +214,8 @@
         <span class="when">Jul – Nov 2025</span>
       </div>
       <ul>
-        <li>Undergraduate course (CS3530), with Dr. Praveen Tammana.</li>
-        <li>Prepared quizzes and assignments, graded submissions, and invigilated examinations.</li>
+        <li>Undergraduate course with Dr. Praveen Tammana. Prepared quizzes and assignments, graded
+        submissions, and invigilated examinations.</li>
       </ul>
     </div>
 
@@ -213,17 +226,17 @@
         <span class="when">May – Jul 2025</span>
       </div>
       <ul>
-        <li>Built a multi-agent system with live voice interaction over WebSockets using Gemini Live;
-        integrated LLMs, VLMs, STT/TTS, and OCR models into agent workflows.</li>
-        <li>Engineered FastAPI backends and deployed them to production.</li>
+        <li>Built a multi-agent system with live voice over WebSockets using Gemini Live, integrating
+        LLMs, VLMs, STT/TTS, and OCR into agent workflows; engineered FastAPI backends and deployed
+        them to production.</li>
       </ul>
     </div>
 
     <h2>Technical Skills</h2>
     <dl class="skills">
       <div><dt>Languages</dt><dd>C++, C, Python, P4, Bash, SQL</dd></div>
-      <div><dt>Networking &amp; systems</dt><dd>Intel Tofino, BMv2, Mininet, P4Runtime, PTF, DPDK, RDMA, Linux, gRPC, Git</dd></div>
-      <div><dt>ML / AI</dt><dd>vLLM, LLMs, VLMs, OCR, agent workflows, LangGraph, Hugging Face</dd></div>
+      <div><dt>Networking &amp; systems</dt><dd>Intel Tofino, BMv2, Mininet, P4Runtime, PTF, DPDK, RDMA, NCCL, Linux, gRPC, Git</dd></div>
+      <div><dt>ML / AI</dt><dd>PyTorch, vLLM, Triton, CUDA graphs, LLMs, VLMs, OCR, agent workflows, LangGraph, Hugging Face</dd></div>
       <div><dt>Other</dt><dd>FastAPI, WebSockets, PostgreSQL, MySQL, OpenCV, NumPy, Google Cloud</dd></div>
     </dl>
 

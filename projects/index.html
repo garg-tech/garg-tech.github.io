@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects — Devansh Garg</title>
-<meta name="description" content="Projects by Devansh Garg: cost-efficient LLM inference, in-network allreduce, datacenter networking, and programmable data plane security on Intel Tofino.">
+<meta name="description" content="Projects by Devansh Garg: cost-efficient LLM inference, LLM inference re-sharding across GPUs, in-network allreduce, datacenter networking, and programmable data plane security on Intel Tofino.">
 <link rel="canonical" href="https://garg-tech.github.io/projects/">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
@@ -75,6 +75,29 @@
     </div>
 
     <h2>Past</h2>
+
+    <div class="proj" id="seesaw">
+      <h3>Seesaw: LLM inference with runtime re-sharding</h3>
+      <p class="meta">Course project · IIT Hyderabad · Nov – Dec 2026</p>
+      <p>Prefill and decode want opposite layouts: prefill is communication-heavy and runs best with
+      pipeline parallelism, decode is bound by weight loading and runs best with tensor parallelism.
+      Serving engines pick one layout for both. This engine switches, re-sharding the model between
+      phases. An independent reimplementation of the core idea of <em>Seesaw: High-throughput LLM
+      Inference via Model Re-sharding</em> (Su et al., 2025), on hardware the paper does not target:
+      two unequal GPUs, and too little host memory to stage a copy of the weights.</p>
+      <ul>
+        <li>1500 lines of Python serving Gemma 4 12B across two heterogeneous 24 GB GPUs with no
+        peer-to-peer link, reusing vLLM's Triton attention kernels behind an OpenAI-compatible API.</li>
+        <li>Every tensor is stored as two halves in both layouts, so a switch exchanges whole tensors
+        directly over NCCL and costs 0.7–1.2 s, about 2.5% of a round.</li>
+        <li>1.31× the total throughput of vLLM's best layout at 512-token outputs and 1.27–1.28×
+        at 1024, from 32 concurrent requests up, with no failed requests at any level.</li>
+        <li>The same engine pinned to one layout matches vLLM at 0.99–1.07×, which places the gain in
+        the re-sharding rather than in a faster engine.</li>
+      </ul>
+      <p class="links"><a href="https://github.com/garg-tech/seesaw" target="_blank" rel="noopener">Code</a></p>
+      <p class="tags">LLM inference · tensor parallelism · pipeline parallelism · NCCL · vLLM</p>
+    </div>
 
     <div class="proj" id="p4tval">
       <h3>P4TVal: baseline and evaluation</h3>
