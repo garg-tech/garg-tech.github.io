@@ -55,18 +55,6 @@
       <p class="tags">vLLM · LLM serving · inference systems</p>
     </div>
 
-    <div class="proj" id="in-network">
-      <h3>Dedicated dense-sum unit for in-network allreduce</h3>
-      <p class="meta">Course project · IIT Hyderabad · Oct 2026 – Present</p>
-      <p>A fixed-function path for dense FP16/FP32 sums extending Flare (SC ’21), a programmable RISC-V
-      switch for in-network allreduce, keeping its cores for sparse data and custom operators.
-      Reproduced Flare in the PsPIN cycle-accurate simulator, matching 52 of 56 configurations within
-      ±4% of published results, and quantified the cost of dense sums on programmable cores: Flare peaks
-      at 54% of its 6.4 Tbps line rate and needs an estimated 10.6× more logic area than ideal fixed
-      adders at line rate.</p>
-      <p class="tags">in-network computing · allreduce · RISC-V · distributed training</p>
-    </div>
-
     <div class="proj" id="congestion">
       <h3>Datacenter congestion control</h3>
       <p class="meta">IIT Hyderabad · 2025–present</p>
@@ -97,6 +85,18 @@
       </ul>
       <p class="links"><a href="https://github.com/garg-tech/seesaw" target="_blank" rel="noopener">Code</a></p>
       <p class="tags">LLM inference · tensor parallelism · pipeline parallelism · NCCL · vLLM</p>
+    </div>
+
+    <div class="proj" id="in-network">
+      <h3>Dedicated dense-sum unit for in-network allreduce</h3>
+      <p class="meta">Course project · IIT Hyderabad · Oct – Dec 2026</p>
+      <p>A fixed-function path for dense FP32 sums extending Flare (SC ’21), a programmable RISC-V
+      switch for in-network allreduce, keeping its cores for sparse data and custom operators.
+      Reproduced Flare in the PsPIN cycle-accurate simulator, matching 52 of 56 configurations within
+      ±4% of published results, and quantified the cost of dense sums on programmable cores: Flare peaks
+      at 54% of its 6.4 Tbps line rate and needs an estimated 10.6× more logic area than ideal fixed
+      adders at line rate.</p>
+      <p class="tags">in-network computing · allreduce · RISC-V · distributed training</p>
     </div>
 
     <div class="proj" id="p4tval">

@@ -116,21 +116,6 @@
     </div>
     <div class="entry">
       <div class="entry-head">
-        <h3>Dedicated Dense-Sum Unit for In-Network Allreduce <span>· IIT Hyderabad, course project</span></h3>
-        <span class="when">Oct 2026 – Present</span>
-      </div>
-      <ul>
-        <li>Designing a fixed-function path for dense FP16/FP32 sums to extend Flare (SC ’21), a programmable
-        RISC-V switch for in-network allreduce, keeping its cores for sparse data and custom operators.</li>
-        <li>Reproduced Flare in the PsPIN cycle-accurate simulator, matching 52 of 56 configurations
-        within ±4% of published results.</li>
-        <li>Quantified the cost of dense sums on programmable cores: Flare peaks at 54% of its
-        6.4 Tbps line rate and needs an estimated 10.6× more logic area than ideal fixed adders at line
-        rate.</li>
-      </ul>
-    </div>
-    <div class="entry">
-      <div class="entry-head">
         <h3>LLM Inference Engine with Runtime Re-sharding (Seesaw) <span>· IIT Hyderabad, course project</span></h3>
         <span class="when">Nov – Dec 2026</span>
       </div>
@@ -143,6 +128,21 @@
         <li>Attributed the gain to re-sharding, not engine differences: the same engine pinned to TP
         matched vLLM TP2 at 0.99–1.07×.
         <a href="https://github.com/garg-tech/seesaw" target="_blank" rel="noopener">[code]</a></li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Dedicated Dense-Sum Unit for In-Network Allreduce <span>· IIT Hyderabad, course project</span></h3>
+        <span class="when">Oct – Dec 2026</span>
+      </div>
+      <ul>
+        <li>Designing a fixed-function path for dense FP32 sums to extend Flare (SC ’21), a programmable
+        RISC-V switch for in-network allreduce, keeping its cores for sparse data and custom operators.</li>
+        <li>Reproduced Flare in the PsPIN cycle-accurate simulator, matching 52 of 56 configurations
+        within ±4% of published results.</li>
+        <li>Quantified the cost of dense sums on programmable cores: Flare peaks at 54% of its
+        6.4 Tbps line rate and needs an estimated 10.6× more logic area than ideal fixed adders at line
+        rate.</li>
       </ul>
     </div>
     <div class="entry">
